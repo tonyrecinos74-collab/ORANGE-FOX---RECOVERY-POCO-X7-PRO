@@ -1,4 +1,4 @@
-![OrangeFox](1798139129690.jpg)
+![OrangeFox](1798144200945.jpg)
 
 # OrangeFox - POCO X7 Pro (rodin)
 
