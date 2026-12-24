@@ -1,2 +1,9 @@
-# ORANGE-FOX---RECOVERY-POCO-X7-PRO
-OrangeFox para POCO X7 Pro (rodin). Solo crDroid 13.2 (kernel 6.6.144). Kernels 6.6.118+, backups y root con OrangeFox.
+# OrangeFox - POCO X7 Pro (rodin)
+
+Only works with **crDroid 13.2** (latest, kernel **6.6.144**).
+
+- Lets you flash kernels.
+- Includes backup support.
+- You can root with OrangeFox.
+
+Kernels 6.6.118 and up work. Below 6.6.118 I don't recommend it (haven't tested it yet, mostly just my guess).
